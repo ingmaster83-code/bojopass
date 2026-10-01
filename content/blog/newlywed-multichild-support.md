@@ -13,7 +13,7 @@ slug: newlywed-multichild-support
 - **신혼부부 전용 대출**: 낮은 금리의 전세자금, 주택구입자금 대출
 - **임대주택 우선 공급**: 행복주택 등 신혼부부 유형
 
-청약 관련 내용은 [aptpass의 신혼부부 특별공급](https://aptpass.kr/blog/newlywed-income-criteria.html)에서 소득 기준을 자세히 볼 수 있습니다.
+청약 관련 내용은 aptpass의 신혼부부 특별공급에서 소득 기준을 자세히 볼 수 있습니다.
 
 ## 금융 분야
 

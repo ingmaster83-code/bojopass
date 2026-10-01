@@ -16,7 +16,7 @@ slug: student-housing-support
 ## 2. 공공·지자체 청년 임대주택
 
 - 대학생과 청년을 위한 **행복주택, 청년 임대주택** 등이 있습니다.
-- 소득·자산 기준과 나이, 무주택 요건이 있습니다([임대주택 유형 참고](https://aptpass.kr/blog/rental-housing-types.html)).
+- 소득·자산 기준과 나이, 무주택 요건이 있습니다(임대주택 유형 참고).
 - 모집 시기가 정해져 있고 경쟁이 있으므로 알림을 설정해 두세요([알림·캘린더](/blog/notification-and-calendar-habits.html)).
 
 ## 3. 월세 지원
