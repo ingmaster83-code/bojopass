@@ -1,0 +1,158 @@
+[
+ {
+  "key": "start",
+  "name": "지원금 찾기·신청 기본",
+  "desc": "지원금을 찾고 신청하고 받기까지의 기본 안내.",
+  "intro": "지원금은 **대상 확인 → 서류 준비 → 신청 → 지급 확인** 순서로 진행됩니다. 먼저 [중위소득 계산기](/tools/median-income.html)로 소득 기준을 가늠하고 [상황별 지원 찾기](/tools/find-guide.html)를 써 보세요.",
+  "slugs": [
+   "how-to-find-subsidies",
+   "subsidy-faq-beginners",
+   "income-asset-criteria",
+   "document-preparation-guide",
+   "online-vs-visit-application",
+   "payment-timing-check",
+   "after-receiving-checklist",
+   "appeal-after-rejection",
+   "duplicate-benefits",
+   "subsidies-and-taxes-insurance",
+   "yearly-benefit-calendar",
+   "notification-and-calendar-habits",
+   "voucher-usage-tips",
+   "welfare-consultation-guide",
+   "local-welfare-centers-guide",
+   "local-government-subsidies",
+   "subsidy-scam-prevention"
+  ]
+ },
+ {
+  "key": "youth",
+  "name": "청년·학생",
+  "desc": "청년 월세·자산형성·취업, 학자금과 교육비.",
+  "intro": "청년 지원은 접수 기간이 짧고 해마다 조건이 바뀌는 것이 많습니다. 분야별 흐름은 [청년정책 데이터](/data/youth-and-life-stage.html)에서 볼 수 있습니다.",
+  "slugs": [
+   "youth-support-overview",
+   "youth-rent-support",
+   "youth-asset-building-accounts",
+   "youth-job-seeking-allowance",
+   "youth-startup-support",
+   "youth-mental-health-support",
+   "youth-shelter-support",
+   "foster-care-leaving-support",
+   "student-financial-aid",
+   "student-loan-repayment",
+   "student-housing-support",
+   "education-expense-support",
+   "school-supplies-uniform-support",
+   "free-learning-resources"
+  ]
+ },
+ {
+  "key": "family",
+  "name": "임신·출산·육아·가족",
+  "desc": "출산·육아 급여와 돌봄, 가족 지원.",
+  "intro": "임신·출산 지원은 신청 기한이 있는 것이 많아 **출생신고 때 함께 신청**하는 것이 좋습니다.",
+  "slugs": [
+   "childbirth-support",
+   "maternity-leave-benefit",
+   "childcare-leave-benefit",
+   "child-allowance-parent-benefit",
+   "postpartum-care-support",
+   "infertility-treatment-support",
+   "vaccination-support",
+   "child-care-service",
+   "after-school-care-options",
+   "child-development-screening",
+   "child-meal-support",
+   "single-parent-support",
+   "teen-pregnancy-support",
+   "newlywed-multichild-support",
+   "multicultural-family-support",
+   "foster-adoption-support",
+   "child-protection-support"
+  ]
+ },
+ {
+  "key": "senior",
+  "name": "어르신·노후",
+  "desc": "기초연금, 일자리, 돌봄과 노후 준비.",
+  "intro": "어르신 지원은 본인이 신청해야 시작되는 것이 많습니다. 가족이 함께 확인해 주세요.",
+  "slugs": [
+   "basic-pension-seniors",
+   "national-pension-timing",
+   "retirement-pension-tax-basics",
+   "senior-jobs-and-care",
+   "dementia-family-support",
+   "elderly-home-improvement",
+   "elder-abuse-prevention",
+   "funeral-and-bereavement-support",
+   "survivor-pension-procedures"
+  ]
+ },
+ {
+  "key": "job",
+  "name": "일자리·사업",
+  "desc": "실업급여, 직업훈련, 소상공인·농어업 지원.",
+  "intro": "일자리 지원은 **퇴사 직후** 확인해야 하는 것이 많습니다. 기한을 놓치지 마세요.",
+  "slugs": [
+   "unemployment-benefit",
+   "unemployment-vs-employment-support",
+   "employment-success-package",
+   "naeil-baeum-card",
+   "career-break-women-support",
+   "middle-aged-employment-support",
+   "lifelong-education-vouchers",
+   "small-business-support",
+   "self-employed-employment-insurance",
+   "farmers-fishers-support",
+   "rural-settlement-support",
+   "earned-income-tax-credit"
+  ]
+ },
+ {
+  "key": "living",
+  "name": "생활·주거·금융",
+  "desc": "생계, 주거, 공과금, 빚 문제에 관한 지원.",
+  "intro": "생활이 급하게 어려워졌다면 **긴급복지**부터 확인하세요. 상담을 먼저 받는 것이 빠릅니다.",
+  "slugs": [
+   "basic-livelihood-security",
+   "emergency-welfare-support",
+   "housing-benefit",
+   "rental-deposit-guarantee-insurance",
+   "rental-dispute-help",
+   "utility-bill-discounts",
+   "utility-arrears-help",
+   "phone-internet-bill-support",
+   "energy-voucher",
+   "transit-fare-support",
+   "daily-necessities-support",
+   "food-bank-support",
+   "culture-voucher",
+   "sports-voucher",
+   "low-income-finance-overview",
+   "debt-adjustment-programs",
+   "credit-score-management"
+  ]
+ },
+ {
+  "key": "health",
+  "name": "의료·장애·보호",
+  "desc": "의료비, 장애인 지원, 위기 상황 도움.",
+  "intro": "위급하거나 폭력 피해가 있다면 112·119, 보건복지상담센터 129로 먼저 연락하세요.",
+  "slugs": [
+   "medical-cost-support",
+   "hospital-bill-support-options",
+   "health-insurance-reduction",
+   "care-cost-reduction",
+   "counseling-voucher-services",
+   "addiction-counseling-support",
+   "gambling-problem-help",
+   "disability-support",
+   "disability-employment-support",
+   "veterans-benefits-overview",
+   "domestic-violence-help",
+   "school-violence-response",
+   "disaster-damage-support",
+   "volunteer-programs-guide"
+  ]
+ }
+]

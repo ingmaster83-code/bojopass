@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>기준 중위소득 계산기 (2027년·2026년) | bojopass</title>
+  <meta name="description" content="2027년·2026년 기준 중위소득으로 우리 집이 중위소득의 몇 퍼센트인지, 주요 기준선은 얼마인지 계산합니다.">
+  <meta property="og:title" content="기준 중위소득 계산기 (2027년·2026년)">
+  <meta property="og:description" content="2027년·2026년 기준 중위소득으로 우리 집이 중위소득의 몇 퍼센트인지, 주요 기준선은 얼마인지 계산합니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="bojopass">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://bojopass.kr/tools/median-income.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  
+  <meta name="naver-site-verification" content="7afcd79d93548b43c77d7273bd621aa16842eafc">
+  <meta name="google-adsense-account" content="ca-pub-6464921081676309">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6464921081676309" crossorigin="anonymous"></script>
+  
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZX4XBP4RMQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZX4XBP4RMQ');
+  </script>
+  
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo">bojo<span>pass</span></a>
+      <nav class="nav-links">
+        <a href="/data/">데이터</a>
+        <a href="/tools/">계산기</a>
+        <a href="/#topics">가이드</a>
+        <a href="/about.html">소개</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container article-wrap">
+  <nav class="breadcrumb"><a href="/">홈</a> › <a href="/tools/">지원금 도구</a> › <span>기준 중위소득 계산기 (2027년·2026년)</span></nav>
+  <article class="article">
+    <h1>기준 중위소득 계산기 (2027년·2026년)</h1>
+    <p class="article-meta">가구원 수와 월 소득을 넣으면 중위소득 몇 %인지 계산</p>
+    <div class="article-body"><div class="calc">
+  <label for="y">적용 연도</label>
+  <select id="y"><option value="2027" selected>2027년</option><option value="2026">2026년</option></select>
+  <label for="n">가구원 수</label>
+  <select id="n"><option value="0">1인</option><option value="1">2인</option><option value="2">3인</option><option value="3" selected>4인</option><option value="4">5인</option><option value="5">6인</option></select>
+  <label for="m">가구의 월 소득(만원)</label>
+  <input id="m" type="number" min="0" step="10" value="350">
+  <p class="hint">실제 심사는 재산을 소득으로 환산한 '소득인정액'을 쓰는 사업이 많습니다. 이 계산은 월 소득만 비교하는 참고용입니다.</p>
+  <div class="calc-result" id="res" aria-live="polite"></div>
+</div>
+<h2>가구원 수별 기준 중위소득 (월, 원)</h2>
+<table>
+<thead><tr><th>가구원</th><th>2026년</th><th>2027년</th></tr></thead>
+<tbody>
+<tr><td>1인</td><td>2,564,238</td><td>2,736,042</td></tr>
+<tr><td>2인</td><td>4,199,292</td><td>4,480,645</td></tr>
+<tr><td>3인</td><td>5,359,036</td><td>5,718,091</td></tr>
+<tr><td>4인</td><td>6,494,738</td><td>6,929,885</td></tr>
+<tr><td>5인</td><td>7,556,719</td><td>8,063,019</td></tr>
+<tr><td>6인</td><td>8,555,952</td><td>9,129,201</td></tr>
+</tbody>
+</table>
+<p>2027년 값은 2026년 7월 중앙생활보장위원회에서 정한 금액입니다. 사업마다 적용 시점과 소득 산정 방식이 다르므로 해당 사업 안내를 확인하세요.</p>
+<h2>기준선이 쓰이는 방식</h2>
+<ul>
+<li>기초생활보장 급여는 급여 종류마다 선정 기준 비율이 다릅니다. 예를 들어 생계급여는 32%입니다.</li>
+<li>차상위계층은 대체로 50% 이하를 말합니다.</li>
+<li>청년·출산·돌봄 지원은 60%, 100%, 150% 같은 기준을 두는 경우가 많습니다.</li>
+</ul>
+<p>자세한 개념은 <a href="/blog/income-asset-criteria.html">소득·재산 기준 이해하기</a>에 정리했습니다.</p>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var T={2026:[2564238,4199292,5359036,6494738,7556719,8555952],2027:[2736042,4480645,5718091,6929885,8063019,9129201]};
+  function calc(){
+    var base=T[$('y').value][+$('n').value],m=(+$('m').value||0)*10000,r=m/base*100;
+    var rows=[32,50,60,100,120,150,180].map(function(p){var v=Math.round(base*p/100);
+      return '<tr><td>'+p+'%</td><td>'+v.toLocaleString()+'원</td><td>'+(m<=v?'이하':'초과')+'</td></tr>'}).join('');
+    $('res').innerHTML='<div class="big">중위소득의 '+r.toFixed(1)+'%</div><table><thead><tr><th>기준</th><th>월 소득 기준선</th><th>우리 집</th></tr></thead><tbody>'+rows+'</tbody></table>';
+  }
+  ['y','n','m'].forEach(function(id){$(id).addEventListener('input',calc)});
+  calc();
+})();
+</script></div>
+    <p class="article-note">※ 지원금 제도의 대상·금액·신청 기간은 수시로 바뀝니다. 신청 전에는 반드시 <a href="https://www.gov.kr" target="_blank" rel="noopener">정부24</a>, <a href="https://www.bokjiro.go.kr" target="_blank" rel="noopener">복지로</a> 또는 담당 기관의 공식 안내를 확인하세요.</p>
+  </article>
+  <section class="related">
+    <h2>다른 계산기와 데이터</h2>
+    <ul>
+      <li><a href="/tools/find-guide.html">내 상황에 맞는 지원 찾기</a></li>
+      <li><a href="/data/support-types.html">정부 지원은 정말 &#39;돈&#39;으로 줄까 — 지원 형태 분석</a></li><li><a href="/data/by-target.html">나는 몇 건이나 해당될까 — 대상별 지원 서비스 수</a></li><li><a href="/data/how-to-apply.html">온라인으로 신청할 수 있는 지원은 얼마나 될까</a></li><li><a href="/data/by-region.html">우리 지역은 지원사업이 몇 개일까</a></li>
+    </ul>
+  </section>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>bojopass.kr — 정부지원금 가이드</p>
+      <p class="footer-links">
+        <a href="/about.html">소개</a>
+        <span>|</span>
+        <a href="/contact.html">문의</a>
+        <span>|</span>
+        <a href="/privacy.html">개인정보처리방침</a>
+      </p>
+      <p class="footer-note">본 사이트의 글은 일반적인 정보 제공을 위한 것이며, 지원금 신청 전 반드시 정부24·복지로 등 공식 채널과 담당 기관의 안내를 확인하세요.</p>
+    </div>
+  </footer>
+</body>
+</html>
